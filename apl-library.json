@@ -1,0 +1,20 @@
+{
+  "name": "ewoksorange",
+  "package": "ewoksorange",
+  "version": "1.0.0",
+  "title": "مكتبة ewoksorange — مكتبة ewoksorange للغة APL للغة APL",
+  "description": "مكتبة ewoksorange للغة APL. كلمات عربية للغة APL تلف حزمة ewoksorange.",
+  "entry": "ewoksorange_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ewoksorange"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ewoksorange"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ewoksorange"
+}
