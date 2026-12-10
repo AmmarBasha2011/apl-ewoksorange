@@ -3,7 +3,7 @@
  "package": "ewoksorange",
  "version": "1.0.0",
  "title": "مكتبة ewoksorange للغة APL",
- "description": "مكتبة ewoksorange للغة APL. كلمات عربية للغة APL تلف حزمة ewoksorange.",
+ "description": "ربط سير عمل Ewoks بواجهة Orange بأسماء عربية: اكتشاف الأدوات وبيانات الحزمة.",
  "entry": "ewoksorange_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
